@@ -1,0 +1,30 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "VU",
+  "name": "Vanuatu"
+ },
+ "at": "2026-12-22T09:29:04Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 49,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 49,
+   "bytes": 3984,
+   "south": -19.5511,
+   "north": -15.5157
+  }
+ ],
+ "bytes": 3984,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 0,
+  "parts": [],
+  "bytes": 0,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}
